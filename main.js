@@ -1,9 +1,9 @@
 function digitalClock() {
     let now = new Date();
-    let hours = now.getHours();
+    let hours = now.getHours() - 12;
     let statusText = (hours >= 12)? 'PM' : 'AM';
 
-    if (statusText = 'PM') {
+    if (statusText === 'PM') {
         hours -= 12;
         (hours === 0)?  (hours = 12) : hours ;
     } 
